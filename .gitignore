@@ -1,0 +1,27 @@
+# 1. Node/npm (必須)
+node_modules/
+
+# 2. ビルド出力ディレクトリ (Webpackの出力先)
+# Webpackの設定ファイル(webpack.config.js)の output.path で指定したディレクトリ
+/dist 
+
+# 3. TypeScript/ビルド関連の一時ファイル
+# tsc (TypeScriptコンパイラ) が生成する可能性のある中間ファイル
+*.tsbuildinfo
+
+# 4. ログファイル
+*.log
+npm-debug.log*
+
+# 5. OS/IDE 固有のファイル
+.DS_Store
+.vscode/
+
+# 6. 環境変数ファイル (機密情報を含む場合)
+# 機密情報やAPIキーを含む場合は必ず無視
+.env
+.env.local
+
+# 7. バンドルファイル（念のため個別指定）
+# /dist/ の指定でカバーされますが、念のため
+/bundle.js

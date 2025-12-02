@@ -1,0 +1,12 @@
+{
+  "compilerOptions": {
+    "target": "ES2020",
+    "module": "ES2020",
+    "esModuleInterop": true,
+    "strict": true,
+    "skipLibCheck": true,
+    "moduleResolution": "node",
+    "outDir": "./dist"  // コンパイル後のJSファイルの出力先
+  },
+  "include": ["src/**/*"] // TypeScriptファイルの場所を指定
+}
