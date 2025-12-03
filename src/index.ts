@@ -1,6 +1,6 @@
 import p5 from 'p5';
 import { MouseDrawSketch } from './sketches/MouseDraw';
-//import { FireworkSimSketch } from './sketches/FireworkSim';
+import { FireworkSimSketch } from './sketches/FireworkSim';
 import { GenerativeGridSketch } from './sketches/GenerativeGrid';
 //import { KochFractalSketch } from './sketches/KochFractal'
 //import { GameOfLifeSketch } from './sketches/GameOfLifeSketch';
@@ -9,7 +9,7 @@ import { GenerativeGridSketch } from './sketches/GenerativeGrid';
 // 実行可能なスケッチのマップ
 const SKETCH_MAP: { [key: string]: (p: p5) => void } = {
     MouseDraw: MouseDrawSketch,
-    //FireworkSim: FireworkSimSketch,
+    FireworkSim: FireworkSimSketch,
     GenerativeGrid: GenerativeGridSketch,
     //KochFractal: KochFractalSketch,
     //GameOfLifeSketch: GameOfLifeSketch,
